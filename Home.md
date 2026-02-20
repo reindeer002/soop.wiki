@@ -1,5 +1,5 @@
-라이브러리 개발 과정 및 간단한 해설을 아래 블로그에 기록해두었습니다.
+I’ve documented the development process of my library, along with a brief walkthrough, on my blog.
 
-오픈소스에 기여하고 싶으시거나 SOOP 채팅 프로토콜 및 API 분석과정을 확인하고 싶으시면 블로그 글을 참고하시길 바랍니다.
+If you're interested in contributing to open source or want to see the step-by-step analysis of the SOOP chat protocol and API, please check out the post below.
 
-[npm, soop-extension 라이브러리 (숲 채팅 크롤링-스크래핑)](https://maro5397.tistory.com/126)
+[npm, soop-extension (SOOP chat crawling-scraping) written by Korean](https://maro5397.tistory.com/126)
